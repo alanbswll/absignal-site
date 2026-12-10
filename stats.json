@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-09T00:01:06.133388+00:00",
+  "generated_at": "2026-12-10T00:00:49.247206+00:00",
   "overall": {
-    "count": 3159,
-    "win_rate": 0.5698447893569845,
-    "avg_r": -0.13317299575947006,
-    "profit_factor": 0.6902617673409988,
-    "max_drawdown_r": 436.42714761264716
+    "count": 3176,
+    "win_rate": 0.5702583490863264,
+    "avg_r": -0.1330847630199004,
+    "profit_factor": 0.690169744279578,
+    "max_drawdown_r": 441.1604809459805
   },
   "by_month": {
     "2026-08": {
@@ -37,20 +37,20 @@
       "max_drawdown_r": 121.5208899232414
     },
     "2026-12": {
-      "count": 84,
-      "win_rate": 0.5595238095238095,
-      "avg_r": -0.17533099971828695,
-      "profit_factor": 0.6019512438828081,
-      "max_drawdown_r": 18.866666666666667
+      "count": 101,
+      "win_rate": 0.5742574257425742,
+      "avg_r": -0.1654623187015145,
+      "profit_factor": 0.6113559490964425,
+      "max_drawdown_r": 23.6
     }
   },
   "by_type": {
     "BRK": {
-      "count": 3090,
-      "win_rate": 0.5728626943005182,
-      "avg_r": -0.13186328182620263,
-      "profit_factor": 0.691136748248979,
-      "max_drawdown_r": 412.6938142793139
+      "count": 3107,
+      "win_rate": 0.573268921095008,
+      "avg_r": -0.13178025909559768,
+      "profit_factor": 0.6910380511968686,
+      "max_drawdown_r": 417.4271476126473
     },
     "REV": {
       "count": 69,
@@ -69,17 +69,17 @@
       "max_drawdown_r": 1.0
     },
     "4-6": {
-      "count": 1235,
-      "win_rate": 0.5571776155717761,
-      "avg_r": -0.12208162536065256,
-      "profit_factor": 0.7241689396567702,
-      "max_drawdown_r": 176.6933107363513
+      "count": 1249,
+      "win_rate": 0.5581395348837209,
+      "avg_r": -0.12192772062192042,
+      "profit_factor": 0.7239182348756701,
+      "max_drawdown_r": 180.6933107363513
     },
     "7-8": {
-      "count": 1912,
-      "win_rate": 0.577928870292887,
-      "avg_r": -0.14098265446078762,
-      "profit_factor": 0.6658260809265643,
+      "count": 1915,
+      "win_rate": 0.5780678851174935,
+      "avg_r": -0.14100548407085775,
+      "profit_factor": 0.6656620321398418,
       "max_drawdown_r": 270.92550199569234
     },
     "9-10": {
@@ -91,6 +91,159 @@
     }
   },
   "ledger": [
+    {
+      "date": "2026-12-09T16:30:00+00:00",
+      "pair": "ENAUSDT",
+      "direction": "LONG",
+      "type": "BRK",
+      "score": 6.0,
+      "result": "STOPPED",
+      "r": -1.0
+    },
+    {
+      "date": "2026-12-09T14:30:00+00:00",
+      "pair": "ADAUSDT",
+      "direction": "LONG",
+      "type": "BRK",
+      "score": 6.0,
+      "result": "STOPPED",
+      "r": 0.26666666666666666
+    },
+    {
+      "date": "2026-12-09T14:30:00+00:00",
+      "pair": "SUIUSDT",
+      "direction": "LONG",
+      "type": "BRK",
+      "score": 6.0,
+      "result": "STOPPED",
+      "r": 0.26666666666666666
+    },
+    {
+      "date": "2026-12-09T14:00:00+00:00",
+      "pair": "FILUSDT",
+      "direction": "LONG",
+      "type": "BRK",
+      "score": 6.0,
+      "result": "STOPPED",
+      "r": 0.20000000000000207
+    },
+    {
+      "date": "2026-12-09T13:30:00+00:00",
+      "pair": "NEARUSDT",
+      "direction": "LONG",
+      "type": "BRK",
+      "score": 6.5,
+      "result": "STOPPED",
+      "r": 0.2666666666666652
+    },
+    {
+      "date": "2026-12-09T13:30:00+00:00",
+      "pair": "XRPUSDT",
+      "direction": "LONG",
+      "type": "BRK",
+      "score": 6.0,
+      "result": "STOPPED",
+      "r": 0.266666666666669
+    },
+    {
+      "date": "2026-12-09T13:00:00+00:00",
+      "pair": "XLMUSDT",
+      "direction": "LONG",
+      "type": "BRK",
+      "score": 6.0,
+      "result": "STOPPED",
+      "r": 0.26666666666666666
+    },
+    {
+      "date": "2026-12-09T12:45:00+00:00",
+      "pair": "XRPUSDT",
+      "direction": "LONG",
+      "type": "BRK",
+      "score": 6.0,
+      "result": "STOPPED",
+      "r": 0.18597434632524265
+    },
+    {
+      "date": "2026-12-09T12:30:00+00:00",
+      "pair": "1000SHIBUSDT",
+      "direction": "LONG",
+      "type": "BRK",
+      "score": 6.0,
+      "result": "STOPPED",
+      "r": 0.5999999999999963
+    },
+    {
+      "date": "2026-12-09T12:30:00+00:00",
+      "pair": "RENDERUSDT",
+      "direction": "LONG",
+      "type": "BRK",
+      "score": 6.0,
+      "result": "STOPPED",
+      "r": 0.16346877449121885
+    },
+    {
+      "date": "2026-12-09T12:30:00+00:00",
+      "pair": "LINKUSDT",
+      "direction": "LONG",
+      "type": "BRK",
+      "score": 6.0,
+      "result": "TP3_HIT",
+      "r": 1.2666666666666764
+    },
+    {
+      "date": "2026-12-09T08:15:00+00:00",
+      "pair": "ZECUSDT",
+      "direction": "LONG",
+      "type": "BRK",
+      "score": 6.0,
+      "result": "STOPPED",
+      "r": -1.0
+    },
+    {
+      "date": "2026-12-09T08:15:00+00:00",
+      "pair": "AKTUSDT",
+      "direction": "LONG",
+      "type": "BRK",
+      "score": 6.0,
+      "result": "STOPPED",
+      "r": -1.0
+    },
+    {
+      "date": "2026-12-09T08:00:00+00:00",
+      "pair": "ADAUSDT",
+      "direction": "LONG",
+      "type": "BRK",
+      "score": 6.0,
+      "result": "STOPPED",
+      "r": -1.0
+    },
+    {
+      "date": "2026-12-09T07:00:00+00:00",
+      "pair": "HBARUSDT",
+      "direction": "SHORT",
+      "type": "BRK",
+      "score": 7.0,
+      "result": "STOPPED",
+      "r": -1.0
+    },
+    {
+      "date": "2026-12-09T03:15:00+00:00",
+      "pair": "XRPUSDT",
+      "direction": "SHORT",
+      "type": "BRK",
+      "score": 7.0,
+      "result": "STOPPED",
+      "r": 0.2666666666666637
+    },
+    {
+      "date": "2026-12-09T02:00:00+00:00",
+      "pair": "AKTUSDT",
+      "direction": "SHORT",
+      "type": "BRK",
+      "score": 6.0,
+      "result": "STOPPED",
+      "r": -1.0
+    },
     {
       "date": "2026-12-08T18:45:00+00:00",
       "pair": "NEARUSDT",
