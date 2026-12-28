@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-27T00:02:05.354512+00:00",
+  "generated_at": "2026-12-28T00:00:57.743554+00:00",
   "overall": {
-    "count": 3539,
-    "win_rate": 0.5750636132315522,
-    "avg_r": -0.1370105519670894,
-    "profit_factor": 0.6774372144068673,
-    "max_drawdown_r": 501.0063223075954
+    "count": 3557,
+    "win_rate": 0.5749648382559776,
+    "avg_r": -0.13758733867067852,
+    "profit_factor": 0.6761552943202117,
+    "max_drawdown_r": 506.1229889742623
   },
   "by_month": {
     "2026-08": {
@@ -37,20 +37,20 @@
       "max_drawdown_r": 121.5208899232414
     },
     "2026-12": {
-      "count": 464,
-      "win_rate": 0.6077586206896551,
-      "avg_r": -0.17005814368810807,
-      "profit_factor": 0.5664451721358124,
-      "max_drawdown_r": 83.44584136161272
+      "count": 482,
+      "win_rate": 0.6058091286307054,
+      "avg_r": -0.17307810236088997,
+      "profit_factor": 0.5609281824318475,
+      "max_drawdown_r": 88.56250802827954
     }
   },
   "by_type": {
     "BRK": {
-      "count": 3453,
-      "win_rate": 0.5783830773688786,
-      "avg_r": -0.13450390871465137,
-      "profit_factor": 0.6808409866315734,
-      "max_drawdown_r": 469.87298897426206
+      "count": 3471,
+      "win_rate": 0.5782646295762468,
+      "avg_r": -0.1351080010495615,
+      "profit_factor": 0.679498368650144,
+      "max_drawdown_r": 475.18965564092895
     },
     "REV": {
       "count": 86,
@@ -69,18 +69,18 @@
       "max_drawdown_r": 1.0
     },
     "4-6": {
-      "count": 1374,
-      "win_rate": 0.5663265306122449,
-      "avg_r": -0.12262151191782189,
-      "profit_factor": 0.7171163009154008,
+      "count": 1382,
+      "win_rate": 0.5666666666666667,
+      "avg_r": -0.12242998624486846,
+      "profit_factor": 0.7173371138985172,
       "max_drawdown_r": 198.6605342822015
     },
     "7-8": {
-      "count": 2153,
-      "win_rate": 0.5805852299117511,
-      "avg_r": -0.1467849232431057,
-      "profit_factor": 0.6498857606155984,
-      "max_drawdown_r": 316.0279397424066
+      "count": 2163,
+      "win_rate": 0.5802126675913084,
+      "avg_r": -0.14786312516985978,
+      "profit_factor": 0.6476277910491821,
+      "max_drawdown_r": 320.2946064090733
     },
     "9-10": {
       "count": 5,
@@ -91,6 +91,168 @@
     }
   },
   "ledger": [
+    {
+      "date": "2026-12-27T23:45:00+00:00",
+      "pair": "AAVEUSDT",
+      "direction": "SHORT",
+      "type": "BRK",
+      "score": 7.0,
+      "result": "STOPPED",
+      "r": 0.26666666666666666
+    },
+    {
+      "date": "2026-12-27T23:00:00+00:00",
+      "pair": "XLMUSDT",
+      "direction": "SHORT",
+      "type": "BRK",
+      "score": 6.0,
+      "result": "STOPPED",
+      "r": 0.26666666666666944
+    },
+    {
+      "date": "2026-12-27T22:15:00+00:00",
+      "pair": "FILUSDT",
+      "direction": "SHORT",
+      "type": "BRK",
+      "score": 7.0,
+      "result": "STOPPED",
+      "r": 0.2
+    },
+    {
+      "date": "2026-12-27T21:15:00+00:00",
+      "pair": "SUIUSDT",
+      "direction": "SHORT",
+      "type": "BRK",
+      "score": 6.0,
+      "result": "STOPPED",
+      "r": 0.26666666666666317
+    },
+    {
+      "date": "2026-12-27T20:30:00+00:00",
+      "pair": "DOGEUSDT",
+      "direction": "LONG",
+      "type": "BRK",
+      "score": 7.0,
+      "result": "STOPPED",
+      "r": -1.0
+    },
+    {
+      "date": "2026-12-27T19:00:00+00:00",
+      "pair": "AAVEUSDT",
+      "direction": "LONG",
+      "type": "BRK",
+      "score": 7.0,
+      "result": "STOPPED",
+      "r": -1.0
+    },
+    {
+      "date": "2026-12-27T14:00:00+00:00",
+      "pair": "DOGEUSDT",
+      "direction": "SHORT",
+      "type": "BRK",
+      "score": 6.0,
+      "result": "STOPPED",
+      "r": -1.0
+    },
+    {
+      "date": "2026-12-27T13:00:00+00:00",
+      "pair": "1000SHIBUSDT",
+      "direction": "LONG",
+      "type": "BRK",
+      "score": 6.0,
+      "result": "STOPPED",
+      "r": 0.20000000000000506
+    },
+    {
+      "date": "2026-12-27T11:45:00+00:00",
+      "pair": "XRPUSDT",
+      "direction": "LONG",
+      "type": "BRK",
+      "score": 7.0,
+      "result": "STOPPED",
+      "r": -1.0
+    },
+    {
+      "date": "2026-12-27T11:45:00+00:00",
+      "pair": "DOTUSDT",
+      "direction": "SHORT",
+      "type": "BRK",
+      "score": 6.0,
+      "result": "STOPPED",
+      "r": -1.0
+    },
+    {
+      "date": "2026-12-27T11:00:00+00:00",
+      "pair": "ENAUSDT",
+      "direction": "LONG",
+      "type": "BRK",
+      "score": 6.0,
+      "result": "STOPPED",
+      "r": 0.6000000000000001
+    },
+    {
+      "date": "2026-12-27T09:15:00+00:00",
+      "pair": "TAOUSDT",
+      "direction": "LONG",
+      "type": "BRK",
+      "score": 7.0,
+      "result": "STOPPED",
+      "r": -1.0
+    },
+    {
+      "date": "2026-12-27T08:30:00+00:00",
+      "pair": "HBARUSDT",
+      "direction": "LONG",
+      "type": "BRK",
+      "score": 7.0,
+      "result": "STOPPED",
+      "r": 0.2
+    },
+    {
+      "date": "2026-12-27T08:15:00+00:00",
+      "pair": "BTCUSDT",
+      "direction": "LONG",
+      "type": "BRK",
+      "score": 7.0,
+      "result": "STOPPED",
+      "r": 0.2666666666666774
+    },
+    {
+      "date": "2026-12-27T08:15:00+00:00",
+      "pair": "ETHUSDT",
+      "direction": "LONG",
+      "type": "BRK",
+      "score": 7.0,
+      "result": "STOPPED",
+      "r": 0.2666666666666621
+    },
+    {
+      "date": "2026-12-27T08:00:00+00:00",
+      "pair": "XLMUSDT",
+      "direction": "LONG",
+      "type": "BRK",
+      "score": 7.0,
+      "result": "STOPPED",
+      "r": -1.0
+    },
+    {
+      "date": "2026-12-27T07:30:00+00:00",
+      "pair": "LTCUSDT",
+      "direction": "SHORT",
+      "type": "BRK",
+      "score": 6.0,
+      "result": "STOPPED",
+      "r": -1.0
+    },
+    {
+      "date": "2026-12-27T02:30:00+00:00",
+      "pair": "PAXGUSDT",
+      "direction": "SHORT",
+      "type": "BRK",
+      "score": 6.0,
+      "result": "TP3_HIT",
+      "r": 0.9499999999998286
+    },
     {
       "date": "2026-12-26T22:30:00+00:00",
       "pair": "PAXGUSDT",
