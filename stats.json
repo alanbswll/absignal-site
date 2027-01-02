@@ -1,11 +1,11 @@
 {
-  "generated_at": "2027-01-01T00:00:42.739631+00:00",
+  "generated_at": "2027-01-02T00:00:39.956730+00:00",
   "overall": {
-    "count": 3637,
-    "win_rate": 0.575515818431912,
-    "avg_r": -0.13874393569761734,
-    "profit_factor": 0.6730119438858999,
-    "max_drawdown_r": 522.1342062608392
+    "count": 3656,
+    "win_rate": 0.5752599890530925,
+    "avg_r": -0.13937261619982824,
+    "profit_factor": 0.6717289165644585,
+    "max_drawdown_r": 527.4008729275059
   },
   "by_month": {
     "2026-08": {
@@ -42,21 +42,28 @@
       "avg_r": -0.17550687299737597,
       "profit_factor": 0.5556988170066428,
       "max_drawdown_r": 104.57372531485586
+    },
+    "2027-01": {
+      "count": 19,
+      "win_rate": 0.5263157894736842,
+      "avg_r": -0.2596491228070185,
+      "profit_factor": 0.45185185185184973,
+      "max_drawdown_r": 7.066666666666678
     }
   },
   "by_type": {
     "BRK": {
-      "count": 3551,
-      "win_rate": 0.5787545787545788,
-      "avg_r": -0.13634851308185564,
-      "profit_factor": 0.6761824635969804,
-      "max_drawdown_r": 491.2008729275058
+      "count": 3569,
+      "win_rate": 0.5783571628819737,
+      "avg_r": -0.1370995812337648,
+      "profit_factor": 0.6747064555836695,
+      "max_drawdown_r": 496.4675395941726
     },
     "REV": {
-      "count": 86,
-      "win_rate": 0.4418604651162791,
-      "avg_r": -0.23759689922480384,
-      "profit_factor": 0.5743055555555596,
+      "count": 87,
+      "win_rate": 0.4482758620689655,
+      "avg_r": -0.2325670498084268,
+      "profit_factor": 0.5784722222222263,
       "max_drawdown_r": 33.19999999999977
     }
   },
@@ -69,18 +76,18 @@
       "max_drawdown_r": 1.0
     },
     "4-6": {
-      "count": 1400,
-      "win_rate": 0.5686695278969958,
-      "avg_r": -0.12135434979822501,
-      "profit_factor": 0.7185206052792374,
+      "count": 1404,
+      "win_rate": 0.5684736091298146,
+      "avg_r": -0.12214934452062667,
+      "profit_factor": 0.716805695109163,
       "max_drawdown_r": 198.6605342822015
     },
     "7-8": {
-      "count": 2225,
-      "win_rate": 0.5797752808988764,
-      "avg_r": -0.15026478967594759,
-      "profit_factor": 0.6422811815724327,
-      "max_drawdown_r": 335.93915702898335
+      "count": 2240,
+      "win_rate": 0.5794642857142858,
+      "avg_r": -0.15074664748317712,
+      "profit_factor": 0.6414004845599192,
+      "max_drawdown_r": 339.6058236956501
     },
     "9-10": {
       "count": 5,
@@ -91,6 +98,177 @@
     }
   },
   "ledger": [
+    {
+      "date": "2027-01-01T23:15:00+00:00",
+      "pair": "ZECUSDT",
+      "direction": "SHORT",
+      "type": "BRK",
+      "score": 7.0,
+      "result": "STOPPED",
+      "r": 0.5999999999999976
+    },
+    {
+      "date": "2027-01-01T22:30:00+00:00",
+      "pair": "ENAUSDT",
+      "direction": "SHORT",
+      "type": "BRK",
+      "score": 7.0,
+      "result": "STOPPED",
+      "r": 0.2
+    },
+    {
+      "date": "2027-01-01T21:30:00+00:00",
+      "pair": "LTCUSDT",
+      "direction": "SHORT",
+      "type": "BRK",
+      "score": 7.0,
+      "result": "STOPPED",
+      "r": 0.2666666666666634
+    },
+    {
+      "date": "2027-01-01T21:30:00+00:00",
+      "pair": "XLMUSDT",
+      "direction": "SHORT",
+      "type": "BRK",
+      "score": 7.0,
+      "result": "STOPPED",
+      "r": 0.26666666666666894
+    },
+    {
+      "date": "2027-01-01T21:00:00+00:00",
+      "pair": "FILUSDT",
+      "direction": "SHORT",
+      "type": "BRK",
+      "score": 7.0,
+      "result": "STOPPED",
+      "r": 0.5999999999999974
+    },
+    {
+      "date": "2027-01-01T18:45:00+00:00",
+      "pair": "ENAUSDT",
+      "direction": "LONG",
+      "type": "REV",
+      "score": 4.0,
+      "result": "STOPPED",
+      "r": 0.19999999999999798
+    },
+    {
+      "date": "2027-01-01T16:45:00+00:00",
+      "pair": "AAVEUSDT",
+      "direction": "LONG",
+      "type": "BRK",
+      "score": 6.0,
+      "result": "STOPPED",
+      "r": -1.0
+    },
+    {
+      "date": "2027-01-01T16:15:00+00:00",
+      "pair": "BTCUSDT",
+      "direction": "SHORT",
+      "type": "BRK",
+      "score": 7.0,
+      "result": "STOPPED",
+      "r": -1.0
+    },
+    {
+      "date": "2027-01-01T16:00:00+00:00",
+      "pair": "BCHUSDT",
+      "direction": "SHORT",
+      "type": "BRK",
+      "score": 7.0,
+      "result": "STOPPED",
+      "r": -1.0
+    },
+    {
+      "date": "2027-01-01T14:15:00+00:00",
+      "pair": "DOGEUSDT",
+      "direction": "LONG",
+      "type": "BRK",
+      "score": 7.0,
+      "result": "STOPPED",
+      "r": -1.0
+    },
+    {
+      "date": "2027-01-01T11:45:00+00:00",
+      "pair": "LTCUSDT",
+      "direction": "LONG",
+      "type": "BRK",
+      "score": 7.0,
+      "result": "STOPPED",
+      "r": -1.0
+    },
+    {
+      "date": "2027-01-01T11:15:00+00:00",
+      "pair": "AKTUSDT",
+      "direction": "LONG",
+      "type": "BRK",
+      "score": 6.0,
+      "result": "STOPPED",
+      "r": 0.19999999999999654
+    },
+    {
+      "date": "2027-01-01T10:45:00+00:00",
+      "pair": "XRPUSDT",
+      "direction": "LONG",
+      "type": "BRK",
+      "score": 7.0,
+      "result": "TP3_HIT",
+      "r": 1.266666666666657
+    },
+    {
+      "date": "2027-01-01T10:30:00+00:00",
+      "pair": "ZECUSDT",
+      "direction": "LONG",
+      "type": "BRK",
+      "score": 7.0,
+      "result": "STOPPED",
+      "r": 0.20000000000000184
+    },
+    {
+      "date": "2027-01-01T10:30:00+00:00",
+      "pair": "FILUSDT",
+      "direction": "SHORT",
+      "type": "BRK",
+      "score": 6.0,
+      "result": "STOPPED",
+      "r": -1.0
+    },
+    {
+      "date": "2027-01-01T09:15:00+00:00",
+      "pair": "AAVEUSDT",
+      "direction": "LONG",
+      "type": "BRK",
+      "score": 7.0,
+      "result": "STOPPED",
+      "r": 0.26666666666666666
+    },
+    {
+      "date": "2027-01-01T08:45:00+00:00",
+      "pair": "DOGEUSDT",
+      "direction": "LONG",
+      "type": "BRK",
+      "score": 6.5,
+      "result": "STOPPED",
+      "r": -1.0
+    },
+    {
+      "date": "2027-01-01T06:30:00+00:00",
+      "pair": "LTCUSDT",
+      "direction": "SHORT",
+      "type": "BRK",
+      "score": 7.0,
+      "result": "STOPPED",
+      "r": -1.0
+    },
+    {
+      "date": "2027-01-01T01:15:00+00:00",
+      "pair": "BNBUSDT",
+      "direction": "LONG",
+      "type": "BRK",
+      "score": 7.0,
+      "result": "STOPPED",
+      "r": -1.0
+    },
     {
       "date": "2026-12-31T22:15:00+00:00",
       "pair": "BTCUSDT",
